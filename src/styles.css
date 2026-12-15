@@ -157,6 +157,10 @@
   --coral-quiet: oklch(0.38 0.065 35);
 }
 
+.light {
+  color-scheme: light;
+}
+
 @media (prefers-color-scheme: dark) {
   :root:not(.light):not(.dark) {
     color-scheme: dark;
